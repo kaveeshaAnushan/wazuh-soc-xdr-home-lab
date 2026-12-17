@@ -1,1 +1,10 @@
-
+<group name="local,windows,authentication_failed,">
+  <rule id="100101" level="12" frequency="5" timeframe="60">
+    <if_matched_sid>60122</if_matched_sid>
+    <description>Brute-force alert: Multiple Windows failed logon attempts detected within 60 seconds.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,brute_force,</group>
+  </rule>
+</group>
